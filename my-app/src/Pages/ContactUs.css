@@ -1,0 +1,168 @@
+
+/* Light green page background */
+.page-background {
+    background-color: #f0fff0; /* Very light green/off-white */
+}
+
+/* --- Contact Card Wrapper --- */
+.contact-card-wrapper {
+    padding: 50px 20px;
+    width: 100%;
+}
+
+.contact-card {
+    max-width: 800px; /* Max width of the overall card */
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 20px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    border: 1px solid #e0f2e0; /* Subtle border matching the image */
+}
+
+/* --- Header Styling --- */
+.contact-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-header h1 {
+    font-size: 32px;
+    color: #4CAF50; /* Green primary color */
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    color: #4CAF50; /* Green secondary color for description */
+    font-size: 16px;
+}
+
+/* --- Content Columns (Flexbox) --- */
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Equal width for the two main columns */
+.contact-form-container,
+.contact-info-container {
+    width: 50%;
+    padding: 20px;
+}
+
+/* --- Contact Form Styling --- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20%;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc; /* Underline input style */
+    padding: 8px 0;
+    font-size: 16px;
+    outline: none;
+}
+
+.form-group textarea {
+    width: 94%;
+    height: 60px;
+    padding: 10px;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.submit-button {
+    background-color: #558B5E; /* Darker green for the button */
+    padding: 7px 80px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    color: #ffffff;
+    border: none;
+}
+
+.submit-button:hover {
+    background-color: #4a7550;
+}
+
+/* --- Contact Information Styling --- */
+.contact-info-container {
+    background-color: #f7f7f7; /* Very light grey/off-white background for info box */
+    border-radius: 10px;
+    padding: 30px 25px;
+}
+
+.contact-info-container h2 {
+    font-size: 20px;
+    color: #558B5E; /* Darker green color */
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.info-item i {
+    color: #4CAF50; /* Green icon color */
+    font-size: 18px;
+    margin-right: 15px;
+    width: 25px; /* Fixed width for icon spacing */
+    text-align: center;
+}
+
+.info-item p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+    .contact-card {
+        padding: 30px;
+    }
+
+    .contact-content {
+        flex-direction: column; /* Stack columns vertically */
+    }
+
+    .contact-form-container,
+    .contact-info-container {
+        width: 100%;
+        padding: 5px;
+    }
+
+    .contact-info-container {
+        margin-top: 20px;
+    }
+
+    .submit-button {
+        align-self: stretch; /* Make the button full width */
+    }
+    
+
+.contact-card-wrapper{
+    padding: 0px;
+}
+}

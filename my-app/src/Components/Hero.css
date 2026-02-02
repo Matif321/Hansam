@@ -1,0 +1,87 @@
+
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center; /* KEY CHANGE */
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(16px, 5vw, 8%);
+  overflow-x: hidden;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  color: #fff;
+}
+
+.brand-tag {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.374);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-content h2 {
+  font-size: 52px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn {
+  background-color: #3FA34C;
+  color: #fff;
+  border: none;
+  padding: 14px 26px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth transition for hover effects */
+}
+
+.primary-btn:hover {
+  background-color: #2ed73ac1; /* slightly darker green */
+  transform: scale(1.01);    /* subtle zoom effect */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* adds depth */
+}
+
+
+.trust-line {
+  display: block;
+  margin-top: 25px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+@media (max-width: 768px) {
+    .hero-content h2 {
+      font-size: 40px;
+    }
+    .hero-section img{
+ border: 22px solid red;
+  width: 100%;
+
+}
+  }

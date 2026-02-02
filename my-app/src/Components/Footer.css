@@ -1,0 +1,138 @@
+
+/* Footer Container and Styling */
+.footer {
+    background-color:#2e5939; 
+    color: white; 
+    padding: 40px 0 10px;
+    line-height: 1.5;
+}
+
+.footer-container {
+    max-width: 1200px; /* Max width for the content area */
+    margin: 0 auto; /* Center the container */
+    padding: 0 20px;
+}
+
+/* Main Content (Columns) Layout using Flexbox */
+.footer-content {
+    display: flex;
+    justify-content: space-between; /* Distribute columns evenly */
+    flex-wrap: wrap; 
+}
+
+.footer-col {
+    width: 23%; /* Approximately equal width for four columns */
+    padding: 0 10px;
+    margin-bottom: 30px;
+}
+
+.about-col {
+    width: 30%; /* Give the first column more space for the text */
+}
+
+/* Adjust width for the last column group (Service/Follow) to be smaller */
+.service-follow-col {
+    width: 15%;
+}
+
+/* Headings Styling */
+.footer-col h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+/* List Styling (Quick Links) */
+.quick-links-col ul {
+    list-style: none;
+}
+
+.quick-links-col ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    transition: color 0.3s;
+        
+}
+.About, .contact{
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    transition: color 0.3s;
+}
+
+.quick-links-col ul li a:hover {
+    text-decoration: underline;
+}
+.quick-links-col .About:hover,
+.quick-links-col .contact:hover {
+    text-decoration: underline;
+}
+/* Contact Info Styling */
+.contact-info-col p {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-info-col p i {
+    margin-right: 10px;
+    font-size: 14px;
+    margin-top: 3px; /* Align icon better with text */
+}
+
+/* Follow Us (Social Links) Styling */
+.social-links {
+    display: flex;
+    gap: 10px; /* Space between icons */
+}
+
+.social-links a {
+    color: white;
+    font-size: 20px; /* Size of the icons */
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+/* Copyright/Bottom Text Styling */
+.footer-bottom-text {
+    text-align: center;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Light separator line */
+}
+
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 992px) {
+    .footer-content {
+        justify-content: flex-start; /* Align columns left */
+    }
+
+    .footer-col {
+        width: 45%; /* Two columns per row on medium screens */
+    }
+
+    .about-col, .service-follow-col {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-col {
+        width: 100%; /* Stack columns on small screens */
+    }
+
+    .about-col, .service-follow-col {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 30px 0 10px;
+    }
+}

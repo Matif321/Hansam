@@ -1,0 +1,161 @@
+
+/* --- About Section Container --- */
+.about-section {
+    padding: 60px 0;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header Styling --- */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+
+.section-header h2 {
+    font-size: 24px;
+    color: #4CAF50; 
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.section-header .tagline {
+    font-size: 28px;
+    color: #333;
+    /* font-weight: bold; */
+}
+
+/* --- Content Row (Image + Text) --- */
+.content-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 60px;
+    align-items: center;
+}
+
+.image-column {
+    width: 40%;
+}
+
+.text-column {
+    width: 60%;
+}
+
+.hero-image {
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    margin-left: 20px;
+}
+
+/* Text Column Headings */
+.text-column h3 {
+    font-size: 24px;
+    color: #4CAF50; 
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+/* Adjust first heading specifically */
+.text-column .who-we-are h3 {
+    margin-top: 0;
+}
+
+
+.text-column p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+/* --- Values/Features Row --- */
+.values-row {
+    display: flex;
+    justify-content:center;
+    gap: 20px;
+    text-align: center;
+
+}
+
+.value-item {
+    width: 12%; /* Four items, 25% each */
+    padding: 20px 0px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.192);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+}
+
+/* Backgrounds for alternating items */
+.light-background {
+    background-color: #00000040; /* Light grey/off-white */
+}
+
+.green-background {
+    background-color: #00000040; /* Very pale green */
+}
+
+.value-item i {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.value-item p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Specific icon styles */
+.icon-leaf {
+    color: #4CAF50;
+}
+
+.icon-green {
+    color: #558B5E;
+}
+
+.icon-heart {
+    color: #558B5E; 
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 992px) {
+    .content-row {
+        flex-direction: column; /* Stack image and text vertically */
+        text-align: center;
+    }
+    .image-column, .text-column {
+        width: 100%;
+    }
+    .text-column h3 {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .values-row {
+        flex-wrap: wrap; /* Wrap values onto multiple rows */
+        justify-content: center;
+    }
+    .value-item {
+        width: 45%; /* Two items per row */
+        margin-bottom: 15px;
+    }
+    .section-header .tagline {
+        font-size: 24px;
+    }
+}

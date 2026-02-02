@@ -1,0 +1,185 @@
+/* ShoppingCart.css */
+
+.cart-wrapper {
+    max-width: 1200px;
+    width: 95%;
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.084);
+}
+
+.main-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- 2. Layout --- */
+.cart-content {
+    display: flex;
+    gap: 30px;
+}
+
+.product-table-container {
+    flex-grow: 1;
+    width: 65%;
+}
+
+.order-summary {
+    width: 35%;
+    min-width: 250px;
+}
+
+/* --- 3. Product Table Details (Left Side) --- */
+.product-table {
+    width: 100%;
+    border-collapse: separate; 
+    border-spacing: 0;
+}
+
+/* Header */
+.table-header-row th {
+    color: #6B7280; 
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #E5E7EB;
+}
+.header-quantities, .header-price { text-align: center; }
+.header-subtotal { text-align: right; }
+
+/* Product Rows */
+.product-row td { 
+    border-bottom: 1px solid #10B981;
+    padding-top: 15px; 
+    padding-bottom: 15px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.product-details {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    
+}
+
+.product-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #E0F2F1; 
+}
+
+
+
+.product-name {
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.subtotal-column { text-align: right; font-weight: 600; }
+
+/* Quantity Controls */
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: #E6F7E9;
+    border-radius: 9999px;
+    padding: 3px 10px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.quantity-btn {
+    background: none;
+    border: none;
+    color: #4CAF50;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 2px;
+}
+
+.quantity-value {
+    font-weight: 600;
+    color: #10B981; 
+    min-width: 15px;
+    text-align: center;
+}
+
+/* --- 4. Order Summary Details (Right Side) --- */
+.order-summary {
+    background-color: #F0FDF4; 
+    padding: 25px;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: -8px 0 20px rgba(0, 0, 0, 0.135);
+
+}
+
+.summary-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4CAF50;
+    border-bottom: 1px solid #4b7f52;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.shipping-row {
+    border-bottom: 1px solid #4b7f52;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.label {
+    font-weight: 500;
+}
+
+.value {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.total-row {
+    padding-top: 15px;
+}
+
+
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+    .cart-content {
+        flex-direction: column;
+      
+    }
+    .product-table-container, .order-summary {
+        width: 100%;
+        min-width: unset;
+        
+    }
+    .cart-wrapper{
+        padding: 2px;
+
+    }
+    .order-summary{
+        padding: 0px 8px;
+    }
+    .main-title{
+        margin-top: 50px;
+    }
+}

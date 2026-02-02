@@ -1,0 +1,255 @@
+/* Wrapper for all auth pages */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d9f2e6 0%, #bde0c2 100%);
+  font-family: 'Arial', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional: subtle overlay */
+.auth-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.05); /* subtle dark overlay */
+  pointer-events: none;
+}
+
+/* Auth card styling */
+.auth-card {
+  position: relative; /* to be above overlay */
+  background: rgba(34, 77, 34, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  width: 360px;
+  height: 480px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3); /* stronger shadow */
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1; /* above overlay */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+/* Auth icon circle */
+.auth-icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(255,255,255,0.2);
+  margin: 0 auto;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+/* Headings */
+.auth-card h2 {
+  margin: 0.3rem 0 1rem 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Paragraphs */
+.auth-card p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Input groups */
+.input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.input-group input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #c4f0b6;
+  padding: 0.5rem 0;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-group input::placeholder {
+  color: #c4f0b6;
+}
+
+/* Row for login buttons & forgot password */
+.login-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Login / Sign Up / Reset buttons */
+.auth-card button[type="submit"], 
+.login-row button, 
+.send-btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  border: none;
+  background-color: #2c7a7b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.auth-card button[type="submit"]:hover,
+.login-row button:hover,
+.send-btn:hover {
+  background-color: #1f5f61;
+  transform: translateY(-2px);
+}
+
+/* Forgot password text */
+.forgot-password {
+  cursor: pointer;
+  color: #c4f0b6;
+  font-size: 0.9rem;
+}
+
+.forgot-password:hover {
+  color: #fff;
+}
+
+/* Forgot card styling without icon */
+.forgot-card {
+  justify-content: flex-start;
+  padding-top: 3rem;
+  height: 360px;
+}
+
+.forgot-card h2 {
+  margin-bottom: 2rem;
+}
+
+/* Next / back text links */
+.next-text, .back-text, .create-account-text {
+  display: block;
+  margin-top: 1rem;
+  color: #c4f0b6;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+}
+
+.next-text:hover, .back-text:hover, .create-account-text:hover {
+  color: #fff;
+}
+
+/* Social login buttons */
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.social-login button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: black;
+  background-color: white;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.social-login button:hover {
+  background-color: #e6e6e6;
+  transform: translateY(-2px);
+}
+
+.social-login img, 
+.social-login svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Login logo at top */
+.login-logo {
+  width: 80px;
+  height: auto;
+  margin: 0 auto 1rem auto;
+  display: block;
+}
+
+/* Verification card */
+.verification-card {
+  width: 360px;
+  height: 360px;
+  padding: 2rem 2rem;
+  justify-content: flex-start;
+  text-align: center;
+  gap: 30px;
+}
+
+/* OTP inputs */
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.otp-inputs input {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  text-align: center;
+  font-size: 1.2rem;
+  background: transparent;
+  color: #fff;
+  outline: none;
+}
+
+/* OTP underline */
+.otp-underline {
+  height: 1px;
+  background-color: #c4f0b6;
+  width: 190px;
+  margin: 0.5rem auto 1rem auto;
+}
+
+.otp-text {
+  font-size: 0.85rem;
+  color: #c4f0b6;
+  margin-bottom: 1rem;
+}
+
+.resend {
+  color: #ff7f7f;
+  cursor: pointer;
+  margin-left: 0.3rem;
+}
+
+.resend:hover {
+  color: #fff;
+}

@@ -1,0 +1,84 @@
+.subcard-container {
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.subcard-title {
+  font-size: 28px; /* slightly smaller */
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #406a3d;
+}
+
+.subcard-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* space between cards */
+}
+
+.subcard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 0 8px #e0e0e0;
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 220px; /* smaller width */
+  border: 1px solid #4b7f5270
+}
+
+.subcard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.subcard-image {
+  width: 100%;
+  height: 180px; /* smaller height */
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.subcard-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4f8b57;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px; /* slightly smaller font */
+  margin-top: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.subcard-btn:hover {
+  background: #3a6a40;
+}
+
+.subcard-text {
+  margin-top: 10px;
+  font-size: 13px; /* slightly smaller */
+  color: #333;
+}
+
+.subcard-review {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #555;
+}
+
+.subcard-price {
+  margin-top: 5px;
+  font-weight: bold;
+  color: #2c5e30;
+}
+
+.subcard-price span {
+  text-decoration: line-through;
+  color: #888;
+  font-weight: normal;
+  margin-left: 6px;
+}
